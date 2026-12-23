@@ -64,7 +64,7 @@ I set up and maintain these servers myself. Database dumps run daily, archives a
   <img src="assets/timeline-dark.svg" width="100%" alt="Timeline from September 2024 to December 2026 with study, work at Beyim, Yandex, NEXCEL Solutions and SHAI Pro, and results.">
 </picture>
 
-- **NEXCEL Solutions**, co-founder and developer, since February 2026. AI bots, data pipelines, document automation and web services for business clients. I also run a 10-week Scrum program for 8 dual-education students.
+- **NEXCEL Solutions**, co-founder and lead developer, since February 2026. AI bots, data pipelines, document automation and web services for business clients. I also lead two Scrum teams of four interns: I designed the architecture, prepared the servers, WhatsApp and AI services, and agreed the development plan. The teams write the code for an [IELTS Speaking trainer](https://ieltsassistant.nexcel.kz) and a WhatsApp booking bot for car services.
 - **SHAI Pro**, ML/AI engineer in a dual education program, September to November 2026. Mobile app under NDA.
 - **Yandex**, data assessor, August 2025 to July 2026. Search relevance rating and data labeling.
 - **Beyim**, math content specialist, April to August 2025. Learning materials in Kazakh, Russian and English.
