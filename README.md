@@ -1,9 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" width="100%" alt="Tarlan Baimyrza, AI / ML engineer in Astana. A handwritten purchase note is read by a model, checked by code and becomes a clean table.">
+  <img src="assets/hero-dark.svg" width="100%" alt="Tarlan Baimyrza, AI / ML engineer in Astana. A message with an invoice is read by a model, calculated by code and becomes a structured record.">
 </picture>
 
-I'm a co-founder of [NEXCEL Solutions](https://nexcel.kz), where I handle the technical side of client projects, and a third-year Computer Science student at Astana IT University (GPA 3.65 / 4.0). I'm open to internships and junior roles in AI / ML and data engineering.
+I'm a co-founder of [NEXCEL Solutions](https://nexcel.kz), where I handle the technical side of client projects, and a third-year Computer Science student at Astana IT University (GPA 3.65 / 4.0).
+
+**I'm available for AI / ML and data engineering roles, and open to project collaborations with companies and teams.**
 
 **[LinkedIn](https://www.linkedin.com/in/tarlan-baimyrza)** &nbsp;&nbsp; **[tarlan.b06@gmail.com](mailto:tarlan.b06@gmail.com)** &nbsp;&nbsp; **[nexcel.kz](https://nexcel.kz)** &nbsp;&nbsp; **[Published paper](https://doi.org/10.5281/zenodo.24141910)**
 
