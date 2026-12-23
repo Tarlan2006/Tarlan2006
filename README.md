@@ -9,19 +9,17 @@ I'm a co-founder of [NEXCEL Solutions](https://nexcel.kz), where I handle the te
 
 **[LinkedIn](https://www.linkedin.com/in/tarlan-baimyrza)** &nbsp;&nbsp; **[tarlan.b06@gmail.com](mailto:tarlan.b06@gmail.com)** &nbsp;&nbsp; **[nexcel.kz](https://nexcel.kz)** &nbsp;&nbsp; **[Published paper](https://doi.org/10.5281/zenodo.24141910)**
 
-## 3rd place at Claude Code Build Day
+## Highlights
 
-<p align="center">
-  <img src="assets/pixel-police.gif" width="100%" alt="Demo of the travel guide: choosing a language, browsing regions of Kazakhstan, building a route and showing a Kazakh phrase to a local.">
-</p>
+- **3rd place at Claude Code Build Day** in Astana, Delight track (December 2026)
+- **Published conference paper** on [graph-assisted retrieval-augmented generation](https://doi.org/10.5281/zenodo.24141910) (CASJ-2026)
+- **AI tools in client work**: a WhatsApp bot that turns invoices and receipts into records, and a pipeline with 117,000+ public budget observations
+- **My own server setup**: Oracle Cloud VM, Docker, PostgreSQL, daily backups, monitoring and releases with rollback
+- **2nd place in Engineering** at INSPO 2023, International Science Project Olympiad
 
-**Pixel Police, Delight track, 93 points out of 100** (Astana, December 2, 2026). Tourists in Kazakhstan get lost in language and logistics, so our team built a travel guide in one afternoon: a map of 17 regions and 214 places, a route builder with real distances and a Kazakh and Russian phrasebook.
+## Featured projects
 
-I owned Aidos, the guide in the chapan: the character, his knowledge base and the engine that answers questions offline in English, Russian and Kazakh.
-
-## How I split the work between a model and code
-
-A language model is good at reading messy input. It should not be the one doing arithmetic. Most of my projects are built around that line.
+In most of my projects the model reads messy input and the code does the calculations and checks.
 
 | Project | The model | The code | What came out |
 |---|---|---|---|
@@ -32,7 +30,7 @@ A language model is good at reading messy input. It should not be the one doing 
 | **[Energy Imbalance Agent](https://github.com/Tarlan2006/energy-imbalance-agent)** | Chooses tools and explains deviations | Tests for bias, estimates imbalance cost, simulates a battery | Working prototype on synthetic data |
 | **[Photo for Documents](https://github.com/Tarlan2006/photo-nexcel)** | Finds the face in a selfie | Crops to ID card or Green Card rules, all in the browser | [photo.nexcel.kz](https://photo.nexcel.kz) |
 
-## Where it runs
+## Infrastructure
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/servers-light.svg">
@@ -41,7 +39,7 @@ A language model is good at reading messy input. It should not be the one doing 
 
 I set up and maintain these servers myself. Database dumps run daily, archives are encrypted, and a script tests restoring them into a temporary database. Host metrics are collected every minute, and a status email arrives once a day.
 
-## Two years on one chart
+## Experience
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/timeline-light.svg">
@@ -53,6 +51,18 @@ I set up and maintain these servers myself. Database dumps run daily, archives a
 - **Yandex**, data assessor, August 2025 to July 2026. Search relevance rating and data labeling.
 - **Beyim**, math content specialist, April to August 2025. Learning materials in Kazakh, Russian and English.
 
+## Hackathons
+
+| Hackathon | What I did | Result |
+|---|---|---|
+| **Claude Code Build Day**, Dec 2026 | Travel guide to Kazakhstan. I built the guide character, his knowledge base and the engine that answers questions offline in three languages | **3rd place**, Delight track |
+| **Business Cup 2.0**, Nov 2026 | [AIdos](https://github.com/Tarlan2006/westcoded-business-cup), voice-led learning games for children | [Live product](https://aidos.nexcel.kz) |
+| **ForteBank Datathon'26**, Oct 2026 | [Cashier Guard](https://github.com/Tarlan2006/cashier-guard), local video analysis on a CPU | Participant |
+| **HackAlem AI**, 2026 | [GridAgent-Wind](https://github.com/Tarlan2006/GridAgent-Wind), wind power forecast with an LLM agent | Participant. The event holds a Guinness World Records title for an agentic AI hackathon |
+| **Astana Social Impact Hackathon**, Dec 2024 | Social entrepreneurship project | **Nomination** |
+| **Decentrathon 2.0**, Oct 2024 | Telegram bot with learning materials | **Top 50** |
+| **AIESEC × Higgsfield Case Championship** | Business case | **Top 20** |
+
 ## Research
 
 **[Evidence Completeness and Answer Quality in Graph-Assisted Retrieval-Augmented Generation](https://doi.org/10.5281/zenodo.24141910)**<br>
@@ -61,7 +71,7 @@ CASJ-2026 conference proceedings, pp. 12–20, one of four co-authors. We compar
 **Predicting meropenem resistance in *K. pneumoniae* from resistance genes**<br>
 University project, team of three. Four models on 688 isolates, ROC-AUC from 0.943 to 0.966.
 
-## Data work
+## Data projects
 
 | Project | Result | Built with |
 |---|---|---|
@@ -81,7 +91,7 @@ University project, team of three. Four models on 688 isolates, ROC-AUC from 0.9
 
 </details>
 
-## Tools I use
+## Tech stack
 
 | Area | Tools |
 |---|---|
@@ -90,4 +100,4 @@ University project, team of three. Four models on 688 isolates, ROC-AUC from 0.9
 | **Servers** | Linux, Docker Compose, systemd, n8n, Cloudflare, Tailscale |
 | **Web** | TypeScript, React, Next.js, FastAPI |
 
-Certificates: IBM (Python, relational databases, ETL with Airflow and Kafka, ML with Apache Spark), Cisco (Linux Essentials, IT Essentials). 2nd place in Engineering at INSPO 2023.
+Certificates: IBM (Python, relational databases, ETL with Airflow and Kafka, ML with Apache Spark), Cisco (Linux Essentials, IT Essentials).
