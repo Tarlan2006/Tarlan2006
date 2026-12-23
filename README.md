@@ -23,12 +23,10 @@ I'm a co-founder of [NEXCEL Solutions](https://nexcel.kz), where I handle the te
 ## Highlights
 
 - **3rd place at Claude Code Build Day** in Astana, Delight track. [First Anthropic hackathon in Central Asia](https://timesca.com/anthropic-ai-hackathon-central-asia/), 1,500+ applications, 200+ participants
-- **1st in my cohort by GPA** at Astana IT University, member of the Top 100 AITU Students program, studying on a state educational grant
+- **1st in my cohort by GPA** at Astana IT University, on a state educational grant
 - **Published conference paper** on [graph-assisted retrieval-augmented generation](https://doi.org/10.5281/zenodo.24141910) (CASJ-2026)
-- **AI tools in client work**: a WhatsApp bot that turns invoices and receipts into records, and a pipeline with 117,000+ public budget observations
-- **My own server setup**: Oracle Cloud VM, Docker, PostgreSQL, daily backups, monitoring and releases with rollback
-- **HackAlem AI 2026**, energy track: built an AI agent that forecasts wind farm output at the largest agentic AI hackathon, [Guinness World Records title](https://www.guinnessworldrecords.com/world-records/778051-most-participants-in-an-agentic-ai-hackathon), 2,415 participants
-- **2nd place in Engineering** at INSPO 2023, International Science Project Olympiad
+- **HackAlem AI 2026**, energy track: a wind power forecasting agent at the [Guinness World Records](https://www.guinnessworldrecords.com/world-records/778051-most-participants-in-an-agentic-ai-hackathon) agentic AI hackathon, 2,415 participants
+- **Budget data pipeline** for a client: 142 bulletin releases since 2015, 117,000+ observations in one database
 
 ## Featured projects
 
@@ -36,12 +34,19 @@ In most of my projects the model reads messy input and the code does the calcula
 
 | Project | The model | The code | What came out |
 |---|---|---|---|
-| **WhatsApp Expense Bot**<br>client project, private | Reads purchase messages, invoices and receipt photos in Russian and Kazakh | Checks units, prices and totals, removes duplicates, writes to Google Sheets<br><sub>Python, Gemini, n8n, PostgreSQL, Docker</sub> | Right decision (record, ask or skip) in 45 of 45 and 45 of 48 cases on two test sets |
+| **WhatsApp Expense Bot**<br>client project, private | Reads purchase messages, invoices and receipt photos in Russian and Kazakh | Checks units, prices and totals, removes duplicates, writes to Google Sheets<br><sub>Python, Gemini, n8n, PostgreSQL, Docker</sub> | Right decision in 90 of 93 test cases, [details below](#how-i-test-the-model) |
 | **[GridAgent-Wind](https://github.com/Tarlan2006/GridAgent-Wind)**<br>HackAlem AI | Picks a tool and explains the forecast | LightGBM pipeline on ECMWF weather and turbine data, with physical limits<br><sub>Python, LightGBM, FastAPI, OpenAI</sub> | Hourly wind farm forecast for the next 24–48 hours |
-| **[Cashier Guard](https://github.com/Tarlan2006/cashier-guard)**<br>ForteBank Datathon'26, team | RT-DETR and SigLIP find people and objects in cashier video | Builds tracks, roles and a timeline on a plain CPU<br><sub>Python, ONNX Runtime, FastAPI, Docker</sub> | Cashier candidate found in 39 of 40 videos. Violation rules are not enabled yet |
 | **[AIdos](https://github.com/Tarlan2006/westcoded-business-cup)**<br>Business Cup 2.0 | Answers children's questions in Kazakh and English, behind safety limits | Runs the games, timer and progress<br><sub>React, TypeScript, Cloudflare Workers, Groq</sub> | [aidos.nexcel.kz](https://aidos.nexcel.kz) |
 | **[Energy Imbalance Agent](https://github.com/Tarlan2006/energy-imbalance-agent)** | Chooses tools and explains deviations | Tests for bias, estimates imbalance cost, simulates a battery<br><sub>Python, smolagents, Gradio, pytest</sub> | Working prototype on synthetic data |
-| **[Photo for Documents](https://github.com/Tarlan2006/photo-nexcel)** | Finds the face in a selfie | Crops to ID card or Green Card rules, all in the browser<br><sub>React, MediaPipe, Vite, Cloudflare Pages</sub> | [photo.nexcel.kz](https://photo.nexcel.kz) |
+
+## How I test the model
+
+I check new versions of the expense bot's prompt on 93 labelled messages.
+
+- **Decision:** record, ask or skip was right in 45 of 45 and 45 of 48 cases
+- **Every field exact:** 43 of 45 and 41 of 48
+- **Injection attempts:** all 10 messages with fake instructions or spreadsheet formulas were ignored
+- **Regressions:** one prompt rewrite broke 7 cases that used to pass. The test set caught it, and the next version fixed them.
 
 ## Infrastructure
 
@@ -50,26 +55,63 @@ In most of my projects the model reads messy input and the code does the calcula
   <img src="assets/servers-dark.svg" width="100%" alt="WhatsApp messages reach a Linux gateway, travel over Tailscale to an Oracle Cloud VM with n8n, a control panel, Python services and PostgreSQL, and results go to Google Sheets. Panel releases are built, health-checked and rolled back on failure.">
 </picture>
 
-I set up and maintain these servers myself. Database dumps run daily, archives are encrypted, and a script tests restoring them into a temporary database. Host metrics are collected every minute, and a status email arrives once a day.
+I set up and maintain these servers myself. Database dumps run daily, archives are encrypted, and a script tests restoring them into a temporary database.
 
-## Experience
+## Experience and education
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/timeline-light.svg">
   <img src="assets/timeline-dark.svg" width="100%" alt="Timeline from September 2024 to December 2026 with study, work at Beyim, Yandex, NEXCEL Solutions and SHAI Pro, and results.">
 </picture>
 
-- **NEXCEL Solutions**, co-founder and developer, since February 2026. AI bots, data pipelines, document automation and web services for business clients. Examples: a bot that collects running events from 5+ sources, protocol generation for a meter calibration lab, and [nexcel.kz](https://nexcel.kz). I also run a 10-week Scrum program for 8 dual-education students.
+- **NEXCEL Solutions**, co-founder and developer, since February 2026. AI bots, data pipelines, document automation and web services for business clients. I also run a 10-week Scrum program for 8 dual-education students.
 - **SHAI Pro**, ML/AI engineer in a dual education program, September to November 2026. Mobile app under NDA.
 - **Yandex**, data assessor, August 2025 to July 2026. Search relevance rating and data labeling.
 - **Beyim**, math content specialist, April to August 2025. Learning materials in Kazakh, Russian and English.
+- **Astana IT University**, BSc in Computer Science, Big Data Analysis track, 2024–2027. Mentor at the SIAM Club for younger students. Before that, Nazarbayev Intellectual School, 2018–2024.
 
-## Education
+## Tech stack
 
-- **Astana IT University**, BSc in Computer Science, Big Data Analysis track, 2024–2027. GPA 3.65 / 4.0, 1st in the cohort, state educational grant. Mentor at the SIAM Club: discrete mathematics, calculus and machine learning for younger students
-- **Nazarbayev Intellectual School**, 2018–2024
+<p align="center">
+  <img src="assets/stack.svg" width="578" alt="Python, TypeScript, JavaScript, PostgreSQL, scikit-learn, pandas, Gemini, FastAPI, Docker, Linux, n8n, Cloudflare, React, Next.js, Supabase, Git">
+</p>
 
-## Hackathons
+## More
+
+<details>
+<summary><b>Other projects</b></summary>
+<br>
+
+- **[Cashier Guard](https://github.com/Tarlan2006/cashier-guard)** (ForteBank Datathon'26, team): finds people and objects in cashier video on a plain CPU. Violation rules are not enabled yet
+- **[Photo for Documents](https://github.com/Tarlan2006/photo-nexcel)**: crops a selfie to ID card or Green Card rules in the browser, live at [photo.nexcel.kz](https://photo.nexcel.kz)
+
+| Project | Result | Built with |
+|---|---|---|
+| **Budget Bulletin Pipeline**<br>client project, private | 14 tables of Kazakhstan's public budget bulletins since 2015 in one database: 142 releases, 117,000+ observations | Python, PostgreSQL, pytest |
+| **[Personal Finance Tracker](https://github.com/Tarlan2006/personal-finance-tracker-pwa)** | Imports Kaspi, Halyk and Freedom statements without duplicates. [Open the app](https://qarjy.tarlan-b06.workers.dev) | React, TypeScript, Cloudflare D1 |
+| **[Vacancy Digest Bot](https://github.com/Tarlan2006/Telegram_bot_for_vacancy)** | One filtered job digest a day from Telegram channels | Python, Telethon, Llama 3.3 |
+| **[Student Performance](https://github.com/Tarlan2006/student-performance-ml)** | Plain linear regression (R² 0.893) beat tuned gradient boosting (R² 0.884) | scikit-learn |
+
+- **[Customer Retention](https://github.com/Tarlan2006/customer-retention-cohort-sql)** and **[E-commerce Sales](https://github.com/Tarlan2006/ecommerce-sql-project)**: cohort, revenue and category analysis of the Olist dataset in PostgreSQL
+- **[HR Workforce Analytics](https://github.com/Tarlan2006/HR-Workforce-Analytics-SQL-)**: salaries and turnover of 311 employees in 6 departments
+- **Running Events Bot** (client, private): collects running events, drafts posts with an LLM, waits for admin approval
+- **Meter Calibration Protocols** (client, private): a web form that fills protocols, exports DOCX and PDF and emails them
+
+</details>
+<details>
+<summary><b>Research</b></summary>
+<br>
+
+**[Evidence Completeness and Answer Quality in Graph-Assisted Retrieval-Augmented Generation](https://doi.org/10.5281/zenodo.24141910)**<br>
+CASJ-2026 conference proceedings, pp. 12–20, one of four co-authors. We compared three retrieval methods on 200 multi-hop questions with a local 7B model. Graph retrieval found complete evidence more often than dense retrieval (71% against 67%), but the gain in answer quality was not statistically resolved.
+
+**Predicting meropenem resistance in *K. pneumoniae* from resistance genes**<br>
+University project, team of three. Four models on 688 isolates, ROC-AUC from 0.943 to 0.966.
+
+</details>
+<details>
+<summary><b>All hackathons and awards</b></summary>
+<br>
 
 | Hackathon | What I did | Result |
 |---|---|---|
@@ -81,49 +123,12 @@ I set up and maintain these servers myself. Database dumps run daily, archives a
 | **Decentrathon 2.0**, Oct 2024 | Telegram bot with learning materials | **Top 50** |
 | **AIESEC × Higgsfield Case Championship** | Business case | **Top 20** |
 
-## Research
-
-**[Evidence Completeness and Answer Quality in Graph-Assisted Retrieval-Augmented Generation](https://doi.org/10.5281/zenodo.24141910)**<br>
-CASJ-2026 conference proceedings, pp. 12–20, one of four co-authors. We compared three retrieval methods on 200 multi-hop questions with a local 7B model. Graph retrieval found complete evidence more often than dense retrieval (71% against 67%), but the gain in answer quality was not statistically resolved.
-
-**Predicting meropenem resistance in *K. pneumoniae* from resistance genes**<br>
-University project, team of three. Four models on 688 isolates, ROC-AUC from 0.943 to 0.966.
-
-## Data projects
-
-| Project | Result | Built with |
-|---|---|---|
-| **Budget Bulletin Pipeline**<br>client project, private | 14 tables of Kazakhstan's public budget bulletins since 2015 in one database: 142 releases, 117,000+ observations | Python, PostgreSQL, pytest |
-| **[Personal Finance Tracker](https://github.com/Tarlan2006/personal-finance-tracker-pwa)** | Imports Kaspi, Halyk and Freedom statements without duplicates. [Open the app](https://qarjy.tarlan-b06.workers.dev) | React, TypeScript, Cloudflare D1 |
-| **[Vacancy Digest Bot](https://github.com/Tarlan2006/Telegram_bot_for_vacancy)** | One filtered job digest a day from Telegram channels | Python, Telethon, Llama 3.3 |
-| **[Student Performance](https://github.com/Tarlan2006/student-performance-ml)** | Plain linear regression (R² 0.893) beat tuned gradient boosting (R² 0.884) | scikit-learn |
-
-<details>
-<summary>Earlier SQL projects and other client work</summary>
-<br>
-
-- **[Customer Retention](https://github.com/Tarlan2006/customer-retention-cohort-sql)** and **[E-commerce Sales](https://github.com/Tarlan2006/ecommerce-sql-project)**: cohort, revenue and category analysis of the Olist dataset in PostgreSQL
-- **[HR Workforce Analytics](https://github.com/Tarlan2006/HR-Workforce-Analytics-SQL-)**: salaries and turnover of 311 employees in 6 departments
-- **Running Events Bot** (client, private): collects running events, drafts posts with an LLM, waits for admin approval
-- **Meter Calibration Protocols** (client, private): a web form that fills protocols, exports DOCX and PDF and emails them
+2nd place in Engineering at INSPO 2023, International Science Project Olympiad. Member of the Top 100 AITU Students program.
 
 </details>
-
-## Tech stack
-
-<p align="center">
-  <img src="assets/stack.svg" width="578" alt="Python, TypeScript, JavaScript, PostgreSQL, scikit-learn, pandas, Gemini, FastAPI, Docker, Linux, n8n, Cloudflare, React, Next.js, Supabase, Git">
-</p>
-
-| Area | Tools |
-|---|---|
-| **Languages** | Python, SQL, TypeScript, JavaScript, Java (basics) |
-| **AI and ML** | Gemini, OpenAI, Groq, tool calling, smolagents, evaluation sets, scikit-learn, LightGBM, ONNX Runtime |
-| **Data** | PostgreSQL, Supabase, pandas, NumPy, Power BI, ETL pipelines |
-| **Servers** | Linux, Docker Compose, systemd, n8n, Cloudflare, Tailscale, Railway |
-| **Web and bots** | FastAPI, React, Next.js, Tailwind CSS, aiogram, Telethon, Google Apps Script |
-
-## Certifications
+<details>
+<summary><b>Certifications</b></summary>
+<br>
 
 | Area | Courses |
 |---|---|
@@ -131,6 +136,4 @@ University project, team of three. Four models on 688 isolates, ROC-AUC from 0.9
 | **Security and networks** | Cisco: Network Security, Linux Essentials, IT Essentials. ISC2: Access Control. Edureka: Penetration Testing and Vulnerability Scanning |
 | **AI ethics** | Northeastern University: Ethics and AI |
 
-## Contact
-
-Have a project or a role in mind? Write to [tarlan.b06@gmail.com](mailto:tarlan.b06@gmail.com) or message me on [Telegram](https://t.me/Baimyrzat).
+</details>
